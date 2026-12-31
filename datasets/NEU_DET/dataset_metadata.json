@@ -1,0 +1,12 @@
+{
+  "archive_sha256": "cf04bb0b05d364f23e05031b191b20b908a0e5eb11466df74ee7fba98ec835d5",
+  "split_seed": 42,
+  "voc_one_based": false,
+  "full_manifest_sha256": "6cd33cc907735110d6b3a04bdfa77601b0f5f24cecd5fe1d2ea9be75fcc0a9a7",
+  "split_counts": {
+    "test": 180,
+    "train": 1440,
+    "val": 180
+  },
+  "membership_only": true
+}

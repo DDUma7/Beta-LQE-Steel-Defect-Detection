@@ -1,0 +1,29 @@
+{
+  "classes": [
+    "punching_hole",
+    "welding_line",
+    "crescent_gap",
+    "water_spot",
+    "oil_spot",
+    "silk_spot",
+    "inclusion",
+    "rolled_pit",
+    "crease",
+    "waist_folding"
+  ],
+  "dataset_release": "alex000kim/gc10det/versions/1",
+  "dataset_sha256": "bce6eefaac99d0dfb8222115947c56bcda5e88a1e5246bc901b1fdc426f5a49f",
+  "label_aliases": {
+    "10_yaozhed": "10_yaozhe"
+  },
+  "split_policy": "filename_group_v1",
+  "split_seed": 42,
+  "voc_one_based": false,
+  "full_manifest_sha256": "df6b81a67bdf04190fc645e11ff8bd9d198970fc1cc8a49da5a78572cba1f0b5",
+  "split_counts": {
+    "test": 232,
+    "train": 1825,
+    "val": 234
+  },
+  "membership_only": true
+}
