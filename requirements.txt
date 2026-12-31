@@ -1,0 +1,15 @@
+# Use PyTorch and torchvision matched to the selected CUDA runtime.
+# Recorded experiments: torch==2.14.1+cu130, ultralytics==8.3.40.
+# Other dependency versions were not captured; don't treat this as a complete environment lock.
+ultralytics==8.3.40
+pycocotools
+kagglehub
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+Pillow
+tqdm
+ipython
+nbformat

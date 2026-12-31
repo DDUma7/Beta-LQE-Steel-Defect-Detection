@@ -1,0 +1,21 @@
+{
+  "variant": "baseline",
+  "seed": 42,
+  "split_sha256": "6cd33cc907735110d6b3a04bdfa77601b0f5f24cecd5fe1d2ea9be75fcc0a9a7",
+  "archive_sha256": "cf04bb0b05d364f23e05031b191b20b908a0e5eb11466df74ee7fba98ec835d5",
+  "image_size": 640,
+  "batch": 16,
+  "epochs": 100,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "patience": 30,
+  "beta_weight": 0.5,
+  "eta": 1.0,
+  "ultralytics": "8.3.40",
+  "torch": "2.14.1+cu130",
+  "augmentation": "flip_intensity_v1",
+  "initialization": "yolo11s.pt",
+  "nms_iou": 0.7,
+  "score_floor": 0.001,
+  "max_det": 100
+}

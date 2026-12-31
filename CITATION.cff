@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this research implementation, please cite this repository and the article once its publication details are available."
+title: "Beta-LQE Steel Defect Detection"
+type: software
+authors:
+  - given-names: Durgadevi
+    family-names: T
+    affiliation: Pondicherry University
+  - given-names: M.
+    family-names: Sathya
+    affiliation: Pondicherry University
+version: 0.1.0

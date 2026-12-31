@@ -1,0 +1,20 @@
+{
+  "variant": "baseline",
+  "seed": 42,
+  "parameters": 9430114,
+  "gpu": "NVIDIA L4",
+  "forward_latency_ms": 12.318714566667191,
+  "folder": "experiments/baseline_seed42_6e8c091242",
+  "val_AP50_95": 36.6984198117099,
+  "val_AP50": 68.64154042707902,
+  "val_AP75": 34.83182477412411,
+  "val_APS640": null,
+  "val_APM640": 27.150600705579574,
+  "val_APL640": 38.08402854315623,
+  "val_AR1": 24.934668290115578,
+  "val_AR10": 52.08414347504093,
+  "val_AR100": 56.40608484983104,
+  "val_ARS640": null,
+  "val_ARM640": 50.66666666666666,
+  "val_ARL640": 57.06881979556704
+}

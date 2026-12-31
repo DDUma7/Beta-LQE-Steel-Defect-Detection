@@ -1,0 +1,9 @@
+{
+  "dataset": "alex000kim/gc10det/versions/1",
+  "images": 2312,
+  "xml_files": 2294,
+  "txt_files": 0,
+  "resolutions": {
+    "(2048, 1000)": 2312
+  }
+}
